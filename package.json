@@ -1,0 +1,14 @@
+{
+  "name": "exam-registration-portal-root",
+  "version": "1.0.0",
+  "description": "Root workspace runner for Exam Registration Portal",
+  "scripts": {
+    "dev": "npm run dev --prefix Intern_Sug-master/backend",
+    "start": "npm start --prefix Intern_Sug-master/frontend",
+    "all": "concurrently \"npm run dev\" \"npm start\"",
+    "install-all": "npm install --prefix Intern_Sug-master/backend && npm install --prefix Intern_Sug-master/frontend"
+  },
+  "dependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
